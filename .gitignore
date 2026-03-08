@@ -1,0 +1,46 @@
+# Windows OS and user workspace junk
+Desktop/
+Documents/
+Downloads/
+Music/
+Pictures/
+Videos/
+OneDrive/
+3D Objects/
+Contacts/
+Favorites/
+Links/
+Saved Games/
+Searches/
+AppData/
+Local/
+Local Settings/
+NTUSER.DAT*
+ntuser.dat.LOG*
+ntuser.ini
+download_log*.txt
+download_log/
+miniconda3/
+scoop/
+.bun/
+.cache/
+.conda/
+.config/
+.cursor/
+.local/
+.python_history
+PyCharmMiscProject/
+
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyc
+*.egg-info/
+env/
+ENV/
+venv/
+venv*/
+*.env
+*.venv
+*.cache
+__pytest_cache__/
